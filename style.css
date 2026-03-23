@@ -1,0 +1,81 @@
+  body {
+    font-family: 'Roboto', sans-serif;
+    background: linear-gradient(to bottom, #6dd5fa, #2980b9);
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    overflow: hidden;
+  }
+  .weather-card {
+    background: rgba(255,255,255,0.1);
+    border-radius: 20px;
+    padding: 30px;
+    text-align: center;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    width: 300px;
+    transition: transform 0.3s ease;
+  }
+  .weather-card:hover {
+    transform: scale(1.05);
+  }
+  input {
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    width: 70%;
+    margin-bottom: 15px;
+    text-align: center;
+  }
+  button {
+    padding: 10px 20px;
+    border-radius: 10px;
+    border: none;
+    background-color: #ffcc00;
+    color: #333;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+  button:hover {
+    background-color: #ffc107;
+    transform: scale(1.1);
+  }
+  img {
+    width: 100px;
+    animation: float 2s infinite ease-in-out;
+  }
+  @keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+  }
+  .temperature {
+    font-size: 40px;
+    font-weight: bold;
+    margin: 10px 0;
+    animation: fadeIn 1s ease;
+  }
+  .description {
+    font-size: 18px;
+    text-transform: capitalize;
+    margin-bottom: 10px;
+  }
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-20px);}
+    to { opacity: 1; transform: translateY(0);}
+  }
+  .error {
+    color: #ff4d4d;
+    margin-top: 10px;
+    font-weight: bold;
+    animation: shake 0.5s;
+  }
+  @keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    25% { transform: translateX(-5px); }
+    75% { transform: translateX(5px); }
+  }
